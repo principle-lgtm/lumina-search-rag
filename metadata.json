@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Search RAG",
+  "description": "A powerful RAG (Retrieval-Augmented Generation) search engine. Upload your own knowledge base text files for context-aware answers, or let the AI search the web for real-time information.",
+  "requestFramePermissions": []
+}
